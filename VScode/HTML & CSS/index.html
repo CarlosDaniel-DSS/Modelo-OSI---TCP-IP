@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Metadados -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT"
+      crossorigin="anonymous"
+    >
+
+    <!--Estilos da página inicial-->
+    <link 
+      href= "estilos/estilo-pagina-inicial.css"
+      rel= "stylesheet"
+    >
+
+    <!--Nome da página-->
+    <title> Trabalho final de FdSOeRdC </title>
+
+</head>
+
+<body class="bg-white text-dark">
+
+    <header class="header">
+        
+        <div class="container-py5">
+
+            <h1 class="title-box alfa-slab-one-regular">
+              Instituto Federal De Alagoas
+            </h1>
+
+            <p class="ancizar-serif title-box-subtitulo">
+              Trabalho final da materia de FdSOeRdC, orientado pelo professor Arthur
+            </p>
+
+            <h4> Estudantes: Carlos Daniel e Fernando Henrique</h4>
+            <h4> Curso: desenvolvimento de Sistemas </h4>
+            <h4> Disciplina: Fundamentos de Sistemas Operacionais e Redes de Computadores</h4>
+            <h4> Assunto: Modelo OSI x TCP/IP</h4>
+
+        </div>
+
+
+    </header>
+
+    <button id="toggle-theme" class="btn btn-dark">🌙 Tema Escuro</button>
+
+    <main>
+      <div class="centralizado">
+        <section>
+            <h2> O que é o Modelo OSI </h2>
+            <p> 
+              O modelo de interconexão de sistemas abertos (OSI) é um modelo conceitual criado pela Organização 
+              Internacional de Normalização que permite que diversos sistemas de comunicação se comuniquem usando 
+              protocolos padronizados. Em poucas palavras, o OSI fornece um padrão para que diferentes sistemas de computadores possam se comunicar.
+              O modelo OSI pode ser considerado a linguagem universal da rede de computadores. Ele se baseia no conceito de dividir um sistema de comunicação em sete camadas abstratas, empilhadas umas sobre as outras.
+              Cada camada do modelo OSI lida com uma tarefa específica e se comunica com as camadas acima e abaixo dela. Os ataques DDoS são direcionados a camadas específicas de uma conexão de rede: os ataques à camada de aplicação são direcionados à camada de aplicação e os ataques à camada de protocolo são direcionados às camadas 3 e 4.
+            </p>
+
+            <img 
+              src="imagens/modelo OSI/osi_model_7_layers.png" 
+              alt="imagem das 7 camada do modelo OSI" 
+              width="50%"
+              height="auto"
+            >
+        </section>
+
+        <section>
+          <h2> 1.Camada Física</h2>
+          <p>
+            Essa camada inclui o equipamento físico envolvido na transferência de dados, como cabos e switches. Essa também é a camada em que os dados são convertidos em um fluxo de bits, que é uma sequência de 1s e 0s. A camada física de ambos os dispositivos também precisa aceitar, de comum acordo, uma convenção de sinais para que se possa distinguir os 1s dos 0s em ambos os dispositivos.
+          </p>
+
+          <img 
+            src="imagens/modelo OSI/camada_física.png" 
+            alt="Imagem da Camada física"
+            width="50%"
+            height="auto"
+            >
+
+        </section>
+
+        <section>
+          <h2> 2.Camada de Enlance de Dados</h2>
+          <p>
+            A camada de enlace de dados é muito semelhante à camada de rede, a não ser pelo fato de que a camada de enlace de dados facilita a transferência de dados entre dois dispositivos na mesma rede. A camada de enlace de dados pega os pacotes da camada de rede e os divide em pedaços menores denominados "quadros". Como a camada de rede, a camada de enlace de dados também é responsável pelo controle de fluxo e pelo controle de erros na comunicação intrarrede (a camada de transporte faz o controle de fluxo e o controle de erros para comunicações inter-rede).
+          </p>
+
+          <img 
+            src="imagens/modelo OSI/camada_enlance_dados.png" 
+            alt="Imagem da camada de Enlance de Dados"
+            width="50%"
+            height="auto"
+          >
+
+        </section>
+
+        <section>
+          <h2> 3.Camada de Rede </h2>
+          <p>
+            A camada de rede é responsável por facilitar a transferência de dados entre duas redes diferentes. Se os dois dispositivos que estão se comunicando estiverem na mesma rede, a camada de rede será desnecessária. A camada de rede divide os segmentos da camada de transporte em unidades menores denominadas pacotes no dispositivo remetente e remonta esses pacotes no dispositivo receptor. A camada de rede também encontra o melhor caminho físico para que os dados cheguem ao seu destino, o que é conhecido como roteamento.
+            Os protocolos da camada de rede incluem o IP, o protocolo de mensagens de controle da internet (ICMP), o protocolo de gerenciamento de grupos da internet (IGMP) e o conjunto IPsec .
+          </p>
+
+          <img 
+            src="imagens/modelo OSI/camada_rede.png" 
+            alt="Imagem da camada de Rede"
+            width="50%"
+            height="auto"
+          >
+        </section>
+
+        <section>
+          <h2> 4.Camada de Transporte </h2>
+          <p>
+            A camada 4 é responsável pela comunicação de ponta a ponta entre os dois dispositivos. Isso inclui pegar os dados da camada de sessão e dividi-los em porções chamadas segmentos antes de enviá-los para a camada 3. A camada de transporte no dispositivo receptor é responsável por remontar os segmentos em dados que a camada de sessão possa consumir.
+            A camada de transporte também é responsável pelo controle de fluxo e pelo controle de erros. O controle de fluxo determina uma velocidade de transmissão ideal para garantir que um remetente com uma conexão rápida não sobrecarregue um receptor com uma conexão lenta. A camada de transporte executa o controle de erros no lado do receptor, garantindo que os dados recebidos estejam completos e solicitando uma retransmissão caso não estejam.
+            Os protocolos da camada de transporte incluem o Protocolo de Controle de Transmissão (TCP) e o User Datagram Protocol (UDP).
+          </p>
+
+          <img 
+            src="imagens/modelo OSI/camada_transporte.png" 
+            alt="Imagem da camada de Transporte"
+            width="50%"
+            height="auto"
+          >
+        </section>
+
+        <section>
+          <h2> 5.Camada de sessão</h2>,
+          <p>
+            Essa é a camada responsável pela abertura e fechamento da comunicação entre os dois dispositivos. O tempo decorrido entre o momento em que a comunicação é aberta e fechada é conhecido como "sessão". A camada de sessão garante que a sessão permaneça aberta pelo tempo necessário para transferir todos os dados que estão sendo trocados e, em seguida, fecha imediatamente a sessão para evitar o desperdício de recursos. A camada de sessão também sincroniza a transferência de dados com pontos de verificação. Por exemplo, se um arquivo de 100 megabytes estiver sendo transferido, a camada de sessão poderá definir um ponto de verificação a cada 5 megabytes. No caso de uma desconexão ou falha após a transferência de 52 megabytes, a sessão pode ser retomada a partir do último ponto de verificação, o que significa que apenas mais 50 megabytes de dados precisam ser transferidos. Sem os pontos de verificação, a transferência inteira teria que começar novamente do zero.
+          </p>
+
+          <img 
+            src="imagens/modelo OSI/camada_sessão.png" 
+            alt="Imagem da camada de Enlance de Dados"
+            width="50%"
+            height="auto"
+          >
+          
+        </section>
+
+        <section>
+          <h2> 6.Camada de apresentação </h2>
+          <p>
+            Essa camada é a principal responsável pela preparação dos dados para que possam ser usados pela camada de aplicação; em outras palavras, a camada 6 torna os dados apresentáveis para que os aplicativos os consumam. A camada de apresentação é responsável pela tradução, criptografia e compactação dos dados.
+            Dois dispositivos de comunicação que se comunicam podem usar métodos de codificação diferentes; por isso, a camada 6 é responsável pela tradução dos dados de entrada em uma sintaxe que a camada de aplicação do dispositivo receptor possa entender.Se os dispositivos se comunicarem por meio de uma conexão criptografada, a camada 6 será responsável por adicionar a criptografia na extremidade do remetente e decodificar a criptografia na extremidade do destinatário, podendo, assim, apresentar dados não criptografados e legíveis à camada de aplicação.Finalmente, a camada de apresentação também é responsável por compactar os dados recebidos da camada de aplicação antes de entregá-los à camada 5. Isso ajuda a aumentar a velocidade e a eficiência da comunicação ao minimizar a quantidade de dados que serão transferidos.
+          </p>
+
+          <img 
+            src="imagens/modelo OSI/camada_apresentação.png" 
+            alt="Imagem da camada de Enlance de Dados"
+            width="50%"
+            height="auto"
+          >
+        </section>
+
+        <section>
+          <h2> 7.Camada de aplicação </h2>
+          <p> 
+            Essa é a única camada que interage diretamente com os dados do usuário. Os softwares aplicativos, como navegadores web e clientes de e-mail, dependem da camada de aplicação para iniciar as comunicações. Mas é preciso deixar claro que os softwares aplicativos clientes não fazem parte da camada de aplicação, que, na verdade, é responsável pelos protocolos e manipulação de dados dos quais o software depende para apresentar dados significativos ao usuário.Os protocolos da camada de aplicação incluem o HTTP e o SMTP (Protocolo de Transferência de Correio Simples, um dos protocolos que permite a comunicação por e-mail).
+          </p>
+
+          <img 
+            src="imagens/modelo OSI/camada_aplicação.png" 
+            alt="Imagem da camada de Enlance de Dados"
+            width="50%"
+            height="auto"
+          >
+        </section>
+
+      </div>
+
+      <hr>
+
+      <div class="centralizado">
+
+        <section>
+          <h2> O que é TCP? </h2>
+          <p>
+            O protocolo de controle da transmissão (Transmission Control Protocol, TCP) é um padrão de comunicação que permite que programas de aplicativos e dispositivos de computação troquem mensagens em uma rede. Ele foi projetado para enviar pacotes pela internet e garantir a entrega bem-sucedida de dados e mensagens pelas redes.
+            O TCP é um dos padrões básicos que definem as regras da internet e está incluído nos padrões definidos pela Internet Engineering Task Force (IETF). É um dos protocolos mais comumente usados nas comunicações de rede digital e garante a entrega de dados de ponta a ponta.
+            O TCP organiza os dados para que possam ser transmitidos entre um servidor e um cliente. Ele garante a integridade dos dados que são comunicados em uma rede. Antes de transmitir os dados, o TCP estabelece uma conexão entre uma origem e seu destino, que ele garante que permaneça ativa até que a comunicação comece. Então, ele divide grandes quantidades de dados em pacotes menores, garantindo que a integridade dos dados esteja em vigor durante todo o processo.
+            Como resultado, protocolos de alto nível que precisam transmitir dados usam o protocolo TCP.  Exemplos incluem métodos de compartilhamento peer-to-peer, como File Transfer Protocol (FTP), Secure Shell (SSH) e Telnet. Ele também é usado para enviar e receber e-mails por meio do protocolo de acesso a mensagens da internet (IMAP), protocolo de correio (POP) e protocolo de transferência de e-mail simples (SMTP) e para acesso à web por meio do protocolo de transferência de hipertexto (HTTP).
+            Uma alternativa ao TCP na rede é o Protocolo de datagrama do usuário (User Datagram Protocol, UDP), que é usado para estabelecer conexões de baixa latência entre aplicativos e diminuir o tempo de transmissão. O TCP pode ser uma ferramenta de rede cara, pois inclui pacotes ausentes ou corrompidos e protege a entrega de dados com controles como confirmações, inicialização de conexão e controle de fluxo. 
+            O UDP não oferece correção de erros ou sequenciamento de pacotes nem sinaliza um destino antes de entregar os dados, o que o torna menos confiável, porém menos caro. Como tal, é uma boa opção para situações sensíveis ao tempo, como pesquisa de Sistema de Nome de Domínio (DNS), Protocolo de Voz sobre Internet (VoIP) e streaming de mídia.
+          </p>
+
+        </section>
+
+        <section>
+          <h2> O que é IP? </h2>
+          <p>
+            O protocolo de internet (IP) é o método para enviar dados de um dispositivo para outro pela internet. Cada dispositivo tem um endereço IP que o identifica exclusivamente e permite que ele se comunique e troque dados com outros dispositivos conectados à internet.  Atualmente, é considerado o padrão para comunicação rápida e segura diretamente entre dispositivos móveis.
+            O IP é responsável por definir como os aplicativos e dispositivos intercambiam pacotes de dados entre si. É o principal protocolo de comunicações responsável pelos formatos e regras para intercambiar dados e mensagens entre computadores em uma única rede ou várias redes conectadas à internet. Ele faz isso através da Suíte de protocolos para a internet (TCP/IP), um grupo de protocolos de comunicação que são divididos em quatro camadas de abstração.
+            O IP é o protocolo principal dentro da camada de internet do TCP/IP. Seu objetivo principal é entregar pacotes de dados do aplicativo ou dispositivo de origem ao destino usando métodos e estruturas que colocam tags, como informações de endereço, dentro dos pacotes de dados.
+          </p>
+
+        </section>
+
+        <section>
+          <h2> Camada de DataLink: </h2>
+          <p>
+            A camada de DataLink define como os dados devem ser enviados, lida com o ato físico de enviar e receber dados e é responsável por transmitir dados entre aplicativos ou dispositivos em uma rede. Isso inclui definir como os dados devem ser sinalizados por hardware e outros dispositivos de transmissão em uma rede, como o driver do dispositivo de um computador, um cabo Ethernet, uma placa de interface de rede (NIC) ou uma rede sem fio. Ela também é chamada de camada de link, camada de acesso de rede, camada de interface de rede ou camada física e é a combinação das camadas físicas e de link de dados do modelo de Interconexão de Sistemas Abertos (OSI), que padroniza as funções de comunicação em sistemas de computação e telecomunicações.
+          </p>
+        </section>
+
+        <section> Camada de Internet 
+        <p>
+          A camada de internet é responsável por enviar pacotes de uma rede e controlar seu movimento através de uma rede para garantir que eles cheguem ao seu destino. Ele fornece as funções e procedimentos para transferir sequências de dados entre aplicativos e dispositivos em redes.
+        </p>
+
+        </section>
+
+        <section>
+          <h2> Camada de Transporte: </h2>
+          <p>
+            A camada de transporte é responsável por fornecer uma conexão de dados sólida e confiável entre o aplicativos ou dispositivo original e seu destino pretendido. Este é o nível onde os dados são divididos em pacotes e numerados para criar uma sequência. A camada de transporte então determina quantos dados devem ser enviados, para onde devem ser enviados e a que taxa. Ela garante que os pacotes de dados sejam enviados sem erros e em sequência e obtém a confirmação de que o dispositivo de destino recebeu os pacotes de dados.
+          </p>
+        </section>
+
+        <section> 
+          <h2> Camada de Aplicativos: </h2>
+          <p>
+            A camada de aplicativos refere-se a programas que precisam de TCP/IP para ajudá-los a se comunicar uns com os outros. Esse é o nível com o qual os usuários normalmente interagem, como sistemas de e-mail e plataformas de mensagens. Ele combina as camadas de sessão, apresentação e aplicativo do modelo OSI.
+          </p>
+        </section>
+
+      </div>
+
+        
+    </main>
+
+    <footer class="centralizado">
+
+       &copy; 2025 Carlos Daniel, Fernando Henrique. Todos os direitos reservados.
+
+    </footer>
+
+    <script>
+        alert("👋 Bem-vindo! Você está acessando a página sobre o Modelo OSI x TCP/IP.");
+    </script>
+
+     <script>
+    const botao = document.getElementById("toggle-theme");
+
+    botao.addEventListener("click", () => {
+        document.body.classList.toggle("dark-mode");
+
+        if (document.body.classList.contains("dark-mode")) {
+            botao.textContent = "☀️ Tema Claro";
+            botao.classList.remove("btn-dark");
+            botao.classList.add("btn-light");
+        } else {
+            botao.textContent = "🌙 Tema Escuro";
+            botao.classList.remove("btn-light");
+            botao.classList.add("btn-dark");
+        }
+    });
+    </script>
+
+</body>
+</html>
